@@ -10,6 +10,7 @@ An offline bookmark manager and graduate application tracker with a newspaper-st
 ![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20Linux-lightgrey)
 ![Dependencies](https://img.shields.io/badge/pip%20packages-none-brightgreen)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![GitHub release](https://img.shields.io/github/v/release/asmtanjimhassan/the-daily-keep)](https://github.com/asmtanjimhassan/the-daily-keep/releases)
 
 ## Overview
 
@@ -43,7 +44,7 @@ No `pip install` is needed. The app uses only the Python standard library.
 ### Windows
 
 1. Install [Python](https://www.python.org/) and keep the **Tcl/Tk** option ticked.
-2. [Download the ZIP](https://github.com/YOUR-USERNAME/the-daily-keep/archive/refs/heads/main.zip) and extract it.
+2. [Download The Daily Keep](https://github.com/asmtanjimhassan/the-daily-keep/releases/latest/download/the-daily-keep.zip) and extract it.
 3. Double-click `setup.pyw` and follow the setup window.
 4. Open **The Daily Keep** from the desktop icon or Start menu.
 
@@ -51,7 +52,7 @@ No `pip install` is needed. The app uses only the Python standard library.
 
 ```bash
 sudo apt install python3-tk        # Debian or Ubuntu
-git clone https://github.com/YOUR-USERNAME/the-daily-keep
+git clone https://github.com/asmtanjimhassan/the-daily-keep
 cd the-daily-keep
 python3 setup.pyw
 ```
